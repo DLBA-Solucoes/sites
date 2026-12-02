@@ -19,6 +19,7 @@ Sem contatos aqui (repo público). Contatos ficam na lista do Arturo.
 |---|---|---|---|---|
 | SC Máquinas e Implementos Agrícolas | CDL 1 | A | publicado | `/sites/sc-maquinas/` |
 | Arte Laje | CDL 3 | A | publicado | `/sites/arte-laje/` |
+| Sítio Lenz (chalés e restaurante) | cliente | D | prévia (white label, HTML puro) | `/sites/sitio-lenz/` |
 | Hotel Kayros | CDL 9 | D | recomendado | |
 | Hotel Itajara | CDL 2 | D | site fora do ar em 18/11/2026; mesmo template do Kayros | |
 

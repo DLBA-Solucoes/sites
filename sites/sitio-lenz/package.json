@@ -1,0 +1,9 @@
+{
+  "name": "sitio-lenz",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes serve public -l 4321",
+    "build": "node scripts/build.mjs"
+  }
+}
