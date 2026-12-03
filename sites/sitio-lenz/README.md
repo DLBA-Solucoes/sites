@@ -21,9 +21,9 @@ Não seguir o estilo preto/laranja dos cardápios. Logo extraído da arte de hor
 - [ ] Logo oficial em vetor (SVG/PDF) para nitidez máxima. O atual foi recortado da arte de horários
 - [ ] Fotos do restaurante, pratos e área externa em boa resolução (as atuais vieram do Airbnb)
 - [ ] E-mail de contato (se houver)
-- [ ] CNPJ e e-mail do encarregado de dados (LGPD), e texto da Política de Privacidade
+- [ ] Se quiserem formulário, Política de Privacidade ou CNPJ no rodapé: enviar os dados (foram tirados em 03/12 a pedido, para não ter link vazio)
 - [ ] Café da manhã: é opcional? Valor? (story antigo citava diária com café)
-- [ ] Cardápio está atualizado? Preços conferidos?
+- [ ] Cardápio está atualizado? (o site mostra os itens sem preço, a pedido)
 - [ ] Autorização para usar os depoimentos do Airbnb (primeiro nome)
 
 ## Arquivos
